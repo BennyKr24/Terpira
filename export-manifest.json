@@ -1,0 +1,19 @@
+{
+  "name": "terpira-export-manifest",
+  "generatedAt": "2026-03-26T00:00:00Z",
+  "archive": "terpira-export.tar.gz",
+  "includedPaths": [
+    "src/components",
+    "src/lib",
+    "src/data",
+    "public",
+    "README.md",
+    "package.json"
+  ],
+  "notes": {
+    "components": "React-Komponenten (meist .tsx) – evtl. an Ziel-Buildsystem (Next/Vite) anpassen",
+    "lib": "Hilfsfunktionen und Hooks – prüfen, ob Pfade/imports verändert werden müssen",
+    "data": "statische Daten/Artikel – können direkt importiert oder in CMS übertragen werden",
+    "public": "statische Assets (Bilder, Icons)"
+  }
+}
